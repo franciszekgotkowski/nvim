@@ -1,0 +1,17 @@
+require("plugins.plugin-macros")
+
+require("plugins.guess-indent")
+require("plugins.which-key")
+require("plugins.kanagawa")
+require("plugins.todo-comments")
+require("plugins.telescope")
+require("plugins.lsp")
+require("plugins.formatter")
+require("plugins.snippets")
+require("plugins.treesitter")
+
+require("plugins.autopairs")
+require("plugins.dap")
+require("plugins.harpoon")
+require("plugins.undotree")
+require("plugins.tasksrunner")
